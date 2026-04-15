@@ -1,10 +1,9 @@
-<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Indio Motos — Repuestos Moto y Auto | Godoy Cruz, Mendoza</title>
-<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Barlow:ital,wght@0,400;0,600;0,700;1,400&family=Barlow+Condensed:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
     --verde: #2ECC40;
@@ -27,6 +26,28 @@
     color: var(--blanco);
     font-family: 'Barlow', sans-serif;
     overflow-x: hidden;
+  }
+
+  /* ── RESPONSIVE BASE ── */
+  @media (max-width: 768px) {
+    .catalogo { padding: 3rem 1rem; }
+    .indice { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+    .cards-grid { grid-template-columns: 1fr 1fr; }
+    .trayectoria { grid-template-columns: repeat(2, 1fr); }
+    .tray-item:nth-child(2) { border-right: none; }
+    .tray-item:nth-child(4) { border-right: none; }
+  }
+  @media (max-width: 480px) {
+    .cards-grid { grid-template-columns: 1fr; }
+    .indice { grid-template-columns: repeat(2, 1fr); }
+    .tabla-productos { font-size: 0.8rem; }
+    .tabla-productos td { padding: 0.55rem 0.5rem; }
+    .tabla-productos thead th:nth-child(3),
+    .tabla-productos td:nth-child(3) { display: none; }
+    .nav { padding: 0.6rem 1rem; }
+    .nav-logo { font-size: 0.95rem; }
+    .diferencial { padding: 2.5rem 1rem; }
+    .mayorista-banner { flex-direction: column; gap: 0.5rem; }
   }
 
   /* ── HERO ── */
@@ -57,7 +78,7 @@
     display: inline-block;
     border: 1px solid var(--verde);
     color: var(--verde);
-    font-family: 'Barlow Condensed', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-size: 0.75rem;
     font-weight: 700;
     letter-spacing: 0.25em;
@@ -76,7 +97,7 @@
   }
 
   .hero h1 {
-    font-family: 'Black Han Sans', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-size: clamp(2.8rem, 9vw, 6rem);
     line-height: 0.95;
     letter-spacing: -0.02em;
@@ -90,7 +111,7 @@
   }
 
   .hero-sub {
-    font-family: 'Barlow Condensed', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-size: clamp(1rem, 3vw, 1.3rem);
     font-weight: 400;
     color: var(--blanco-apagado);
@@ -106,7 +127,7 @@
     color: var(--negro);
     padding: 1rem 2rem;
     text-align: center;
-    font-family: 'Barlow Condensed', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-size: clamp(0.9rem, 2.5vw, 1.1rem);
     font-weight: 700;
     letter-spacing: 0.08em;
@@ -125,7 +146,7 @@
   .diferencial::before {
     content: '40';
     position: absolute;
-    font-family: 'Black Han Sans', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-size: 28vw;
     color: rgba(46,204,64,0.04);
     top: 50%;
@@ -142,7 +163,7 @@
   }
 
   .diferencial h2 {
-    font-family: 'Black Han Sans', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-size: clamp(1.8rem, 5vw, 3.2rem);
     line-height: 1.1;
     margin-bottom: 1rem;
@@ -190,7 +211,7 @@
   }
 
   .precio-col .label {
-    font-family: 'Barlow Condensed', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-size: 0.75rem;
     font-weight: 700;
     letter-spacing: 0.15em;
@@ -202,7 +223,7 @@
   .precio-col.nosotros .label { opacity: 0.8; }
 
   .precio-col .precio-num {
-    font-family: 'Black Han Sans', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-size: clamp(1.6rem, 5vw, 2.8rem);
     line-height: 1;
     margin-bottom: 0.3rem;
@@ -233,7 +254,7 @@
   .mayorista-banner .icon { font-size: 1.6rem; flex-shrink: 0; margin-top: 0.1rem; }
 
   .mayorista-banner h4 {
-    font-family: 'Barlow Condensed', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-size: 1rem;
     font-weight: 700;
     color: var(--verde);
@@ -268,7 +289,7 @@
   .tray-item:last-child { border-right: none; }
 
   .tray-num {
-    font-family: 'Black Han Sans', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-size: clamp(2.5rem, 6vw, 4rem);
     color: var(--verde);
     line-height: 1;
@@ -276,7 +297,7 @@
   }
 
   .tray-label {
-    font-family: 'Barlow Condensed', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-size: 0.85rem;
     font-weight: 600;
     letter-spacing: 0.1em;
@@ -299,7 +320,7 @@
   }
 
   .catalogo-titulo h2 {
-    font-family: 'Black Han Sans', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-size: clamp(2rem, 6vw, 4rem);
     margin-bottom: 0.5rem;
   }
@@ -325,7 +346,7 @@
     padding: 1rem 0.75rem;
     border-radius: 6px;
     text-align: center;
-    font-family: 'Barlow Condensed', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-size: 0.9rem;
     font-weight: 700;
     letter-spacing: 0.05em;
@@ -364,7 +385,7 @@
   .seccion-header .emoji { font-size: 1.8rem; }
 
   .seccion-header h3 {
-    font-family: 'Black Han Sans', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-size: clamp(1.4rem, 4vw, 2rem);
     line-height: 1;
   }
@@ -382,7 +403,7 @@
   }
 
   .tabla-productos thead th {
-    font-family: 'Barlow Condensed', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -393,31 +414,39 @@
 
   .tabla-productos tbody tr {
     border-bottom: 1px solid #1f1f1f;
-    transition: background 0.15s;
+    transition: background 0.18s;
   }
 
   .tabla-productos tbody tr:hover {
-    background: #161616;
+    background: #222;
+  }
+
+  .tabla-productos tbody tr:hover td {
+    color: var(--blanco) !important;
+  }
+
+  .tabla-productos tbody tr:hover td:first-child {
+    color: var(--verde) !important;
   }
 
   .tabla-productos td {
     padding: 0.75rem 1rem;
-    color: var(--blanco-apagado);
+    color: #777;
     vertical-align: middle;
   }
 
   .tabla-productos td:first-child {
-    font-family: 'Barlow Condensed', sans-serif;
-    font-weight: 700;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 600;
     color: var(--verde);
     letter-spacing: 0.05em;
-    font-size: 0.82rem;
+    font-size: 0.85rem;
     white-space: nowrap;
   }
 
   .tabla-productos td.desc {
-    color: var(--blanco);
-    font-weight: 600;
+    color: #aaa;
+    font-weight: 500;
   }
 
   .btn-consulta {
@@ -425,7 +454,7 @@
     background: transparent;
     border: 1px solid var(--verde);
     color: var(--verde);
-    font-family: 'Barlow Condensed', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-size: 0.75rem;
     font-weight: 700;
     letter-spacing: 0.08em;
@@ -473,7 +502,7 @@
   .card:hover { border-color: #333; transform: translateY(-2px); }
 
   .card-codigo {
-    font-family: 'Barlow Condensed', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-size: 0.75rem;
     font-weight: 700;
     color: var(--verde);
@@ -546,7 +575,7 @@
   }
 
   .cta-seccion h3 {
-    font-family: 'Black Han Sans', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-size: clamp(1.5rem, 4vw, 2.5rem);
     margin-bottom: 0.8rem;
   }
@@ -565,7 +594,7 @@
     gap: 0.6rem;
     background: #25D366;
     color: white;
-    font-family: 'Barlow Condensed', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-size: 1.1rem;
     font-weight: 700;
     letter-spacing: 0.05em;
@@ -613,7 +642,7 @@
   }
 
   .nav-logo {
-    font-family: 'Black Han Sans', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-size: 1.1rem;
     color: var(--blanco);
     text-decoration: none;
@@ -628,7 +657,7 @@
     gap: 0.5rem;
     background: #25D366;
     color: white;
-    font-family: 'Barlow Condensed', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-size: 0.85rem;
     font-weight: 700;
     letter-spacing: 0.05em;
@@ -647,17 +676,7 @@
     to   { opacity: 1; transform: translateY(0); }
   }
 
-  /* ── RESPONSIVE ── */
-  @media (max-width: 600px) {
-    .tabla-productos thead th:nth-child(3),
-    .tabla-productos td:nth-child(3) { display: none; }
 
-    .precio-comparativa { flex-direction: column; }
-    .precio-col.ellos { border-right: none; border-bottom: 1px solid #333; }
-
-    .trayectoria { grid-template-columns: repeat(2, 1fr); }
-    .tray-item:nth-child(2) { border-right: none; }
-  }
 </style>
 </head>
 <body>
@@ -676,7 +695,7 @@
   <div class="hero-badge">⭐ Repuestos Moto y Auto — Godoy Cruz, Mendoza</div>
   <img src="https://i.imgur.com/placeholder-logo.png" alt="Indio Motos Logo" class="hero-logo" onerror="this.style.display='none'">
   <h1>INDIO<span>MOTOS</span></h1>
-  <p class="hero-sub">Más de 40 años abasteciendo a Mendoza y Cuyo. Precios directos del distribuidor, sin intermediarios.</p>
+  <p class="hero-sub">El repuesto que buscás, el precio que esperás. Más de 40 años abasteciendo a Mendoza y Cuyo.</p>
 </section>
 
 <!-- STRIP DE PROPUESTA -->
@@ -687,23 +706,10 @@
 <!-- DIFERENCIAL DE PRECIO -->
 <section class="diferencial">
   <div class="diferencial-inner">
-    <h2>El precio que la<br><em>competencia no te da</em></h2>
+    <h2>El repuesto que buscás,<br><em>el precio que esperás</em></h2>
     <p>
-      Comprás directo a quien distribuye hace 40 años en Mendoza. Sin cadena de intermediarios, sin sobreprecios. El mismo repuesto que en otros lados sale el triple, acá lo pagás justo.
+      Comprás directo a quien distribuye hace más de 40 años en Mendoza. Sin intermediarios, sin sobreprecios. Mejor precio del mercado, garantizado.
     </p>
-
-    <div class="precio-comparativa">
-      <div class="precio-col ellos">
-        <div class="label">Otros locales</div>
-        <div class="precio-num">$2.500</div>
-        <div class="precio-desc">Precio típico de competencia<br>por unidad (ej: lámpara H4)</div>
-      </div>
-      <div class="precio-col nosotros">
-        <div class="label">✦ Indio Motos</div>
-        <div class="precio-num">$1.000</div>
-        <div class="precio-desc">Mismo producto<br>60% más barato</div>
-      </div>
-    </div>
 
     <div class="mayorista-banner">
       <div class="icon">📦</div>
@@ -1205,7 +1211,7 @@
 <!-- FOOTER -->
 <footer>
   <p>
-    <strong style="color: var(--blanco); font-family: 'Black Han Sans', sans-serif; font-size: 1.1rem;">INDIO MOTOS</strong><br>
+    <strong style="color: var(--blanco); font-family: 'Oswald', sans-serif; font-size: 1.1rem;">INDIO MOTOS</strong><br>
     Repuestos de Motos y Autos · Godoy Cruz, Mendoza<br>
     Representación oficial Jukon Brushes — Carbones eléctricos<br><br>
     📞 <a href="tel:+5492615078806">+54 9 261 507-8806</a> &nbsp;|&nbsp;
